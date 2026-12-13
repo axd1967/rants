@@ -92,6 +92,10 @@ So what do you do if you're out of reach of the Internet?
 	- not all routes on the device are synced to the website
 	- **BUG** duplicate tracks (with different lengths) appear.
 	- **BUG** idem for duplicated routes
+	- workaround for duplicates seem to be to 
+		- unselect syncing of all collections in the app (which should remove most objects from the device) 
+		- then delete any remaining objects on the device
+		- then re-sync.
 	- tracks are difficult to use: the device only shows a BEGIN and END and a line
 	- not all map symbols can be shown on the device. or receive a different symbol. why can't the website limit the symbol set to the ones the device supports?
 	- routes with nameless waypoints
