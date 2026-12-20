@@ -33,7 +33,7 @@ As a result:
 
 - it was possible to organise a massive amounts of routes (not necessarly on the device)
 - routes were nicely presented with named waypoints
-- Viking is a FAR superior way to manage routes and waypoints. By far. It allows to give names to nodes, especially endpoints of routes.
+- Viking (or probably any GPX software) is a FAR superior way to manage routes and waypoints than the Explore website. By far. It allows to give names to nodes, especially endpoints of routes.
 
 An earlier update forced me to tweak GPX files.
 
@@ -41,27 +41,32 @@ Now it stubbornly refuses all that. It imposes you to use the Explore website.
 So what do you do if you're out of reach of the Internet?
 
 - device
+	- when changing the recording interval, gaps appear; apparently, recording is paused during this operation
 	- it does not list how much of each object type (wpt, rte, tk, or number of nodes of rte/tk) it has. there is no way to know if the device is fully synced.
 	- waypoint names are limited to 8 chars
-	- the eternal "LOST SATELLITE RECEPTION. OK?" breaks whatever you were doing. Just change the sat indicator!
+	- the eternal "LOST SATELLITE RECEPTION. OK?" breaks whatever you were doing. Just change the sat indicator to indicate that sat reception is (temporarily) lost!
 	- "stealth" mode
-		- prevents recording of waypoints. WTF?
-	- nameless waypoints appear (probably when activating a route)
+		- prevents recording of waypoints. WTF???
+	- the list of nearest waypoints often contains loads of unnamed waypoints due to other processes creating these
 	- GPS altitude is not reliable. My mobile phone gives a better GPS altitude readout than this device.
 	- several **totally useless and stupid** options such as mobile phone notifications
 	- why a track shows a computed area beats me. nothing explained in the manual.
-	- the list of nearest waypoints often contains loads of unnamed waypoints due to other processes creating these
-	- routes appear without any named waypoints. it is not possible to know the direction of the route with FOLLOW.
 	- delete waypoint : confirmation is set to YES, so a mistake is easily made
 	- unsolved bugs
-- user manual is incomplete
-	- does not mention the firmware version
+	- sometimes, show track *on* map (which is different from "show map") does not work
+	- there is no easy way to hide a track that is shown separately on the map. One has to remember which track that was, or open all tracks and find "HIDE"
+	- cardinal directions seem buggy; a waypoint that is located SE to current position is reported as "E"...
+- user manual
+	- does not mention the firmware version (so... is it up-to-date with the new features?)
+	- is incomplete
 - firmware updates
 	- my version: v4.16
 	- the firmware update process (via mobile app) is obscure
-- the mobile app (v4.17.3)
+- the mobile app 
+	- my version: v4.17.3
+	- has numerous negative reviews on the [Google Play store](https://play.google.com/store/apps/details?id=com.garmin.android.apps.explore). The Desktop version reviews are just as bad.
 -	- SYNCING IS TOTALLY OBSCURE!!! even if disabling all collection syncs in the mobile app, all sort of items still remain on the device
-	- and when trings become serious. the app warns that some collections may be too large to sync. WHY DOESN"T THE WEB APP WARN FOR THIS???
+	- and then things become serious. the app warns that some collections may be too large to sync. WHY DOESN"T THE WEB APP WARN FOR THIS???
 	- keeps trying to run in the background
 	- when selecting a waypoint, it keeps trying to show an inverted 3D map
 	- **BUG:** tracks created from routes show up gigantic differences in distances (eg a route of 114km is converted to a track of 336km...)
@@ -89,6 +94,9 @@ So what do you do if you're out of reach of the Internet?
 			- fiddle with these wpts
 	- why would one create a track? a TRACK is the result of following a ROUTE. https://en.wikipedia.org/wiki/GPS_Exchange_Format
 - device data when using the website
+	- routes appear without any named waypoints. it is not possible to know the direction of the route with FOLLOW.
+	- a huge amount of nameless waypoints appear when activating a route. this reduces the utility of the "nearest waypoint" feature significantly. it is also probable that this will clog the waypoint memory, maybe making it impossible to add more waypoints on the go.
+	- almost all routes have no named begin not endpoint, so when activating a route, it is unclear what the begin or endpoints are
 	- not all routes on the device are synced to the website
 	- **BUG** duplicate tracks (with different lengths) appear.
 	- **BUG** idem for duplicated routes
@@ -102,6 +110,8 @@ So what do you do if you're out of reach of the Internet?
 	- some routes on the device do not go away after a sync
 	- duplicated waypoints show up
 - support is very bad
+
+# IN SHORT: THIS IS A HORRIBLE SYSTEM.
 
 ## Suggested/desired improvements
 
