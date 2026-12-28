@@ -71,7 +71,7 @@ So what do you do if you're out of reach of the Internet?
 	- when selecting a waypoint, it keeps trying to show an inverted 3D map
 	- **BUG:** tracks created from routes show up gigantic differences in distances (eg a route of 114km is converted to a track of 336km...)
 - website https://explore.garmin.com
-	- I lost a massive amount of objects because I removed it from the device, so the system assumed the objects were to be removed completely. DUCK!!!!!
+	- **I lost a massive amount of objects because I (probably) removed it from the device, so the @#$%^& system assumed the objects were to be removed completely. DUCK!!!!!**
 	- sometimes you lose the connection to the server...
 	- "discard changes? This action cannot be undone". I intentionally deleted wpts from "Unorganised", so I would expect "Confirm?". Also, whatever you do, the deleted points are gone. BS UX. This website simply SUCKS.
 	- apparently tracks can be synced ... or not ... WTF??????
