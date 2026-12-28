@@ -2,7 +2,9 @@
 
 # THIS SYSTEM IS TOTALLY UNRELIABLE
 
-#	IT S\*U\*C\*K\*S
+#	IT S\*U\*C\*K\*S (\*)
+
+(\*) completely.
 
 A sturdy but not very reliable wrist-worn GPS device.
 
