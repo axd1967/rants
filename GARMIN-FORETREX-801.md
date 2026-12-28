@@ -1,11 +1,5 @@
 # Garmin Foretrex 801
 
-# THIS SYSTEM IS TOTALLY UNRELIABLE
-
-#	IT S\*U\*C\*K\*S (\*)
-
-(\*) completely.
-
 A sturdy but not very reliable wrist-worn GPS device.
 
 - US: https://www.garmin.com/en-US/p/pn/010-02759-00/
@@ -16,6 +10,12 @@ A sturdy but not very reliable wrist-worn GPS device.
 - 2xAAA battery - this was the main reason I bought this device
 
 # The rest is negative
+
+# THIS SYSTEM IS TOTALLY UNRELIABLE
+
+# IT \*S\*U\*C\*K\*S (\*)
+
+(\*) completely.
 
 1. The Explore web app is HORRIBLE. Its behaviour is not user friendly, difficult to understand or predict
 1. Syncing is HORRIBLE
@@ -123,6 +123,8 @@ So what do you do if you're out of reach of the Internet?
 - support is very bad
 
 # IN SHORT: THIS IS A HORRIBLE SYSTEM.
+
+Not sure I will ever buy another piece of Garmin hardware.
 
 ## Suggested/desired improvements
 
