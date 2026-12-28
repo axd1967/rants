@@ -2,6 +2,8 @@
 
 # THIS SYSTEM IS TOTALLY UNRELIABLE
 
+#	IT S\*U\*C\*K\*S
+
 A sturdy but not very reliable wrist-worn GPS device.
 
 - US: https://www.garmin.com/en-US/p/pn/010-02759-00/
@@ -73,6 +75,7 @@ So what do you do if you're out of reach of the Internet?
 	- when selecting a waypoint, it keeps trying to show an inverted 3D map
 	- **BUG:** tracks created from routes show up gigantic differences in distances (eg a route of 114km is converted to a track of 336km...)
 - website https://explore.garmin.com
+	- waypoints created get odd date-time information, so you can't really sort b latest created
 	- **I lost a massive amount of objects because I (probably) removed it from the device, so the @#$%^& system assumed the objects were to be removed completely. DUCK!!!!!**
 		- I lost hundreds of waypoints, routes and recorded tracks for a trip I had done in Paris . THIS TOTALLY SUCKS!!!!
 		- lost several collections that contained various objects
