@@ -1,4 +1,6 @@
-# Garmin Foretrex 801 
+# Garmin Foretrex 801
+
+# THIS SYSTEM IS TOTALLY UNRELIABLE
 
 A sturdy but not very reliable wrist-worn GPS device.
 
