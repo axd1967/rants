@@ -77,6 +77,7 @@ So what do you do if you're out of reach of the Internet?
 	- when selecting a waypoint, it keeps trying to show an inverted 3D map
 	- **BUG:** tracks created from routes show up gigantic differences in distances (eg a route of 114km is converted to a track of 336km...)
 - website https://explore.garmin.com
+	- the export function is UNRELIABLE. data is not completely exported. **in fact, teh Garmin software struggles to handle the GPX format.**
 	- waypoints created get odd date-time information, so you can't really sort b latest created
 	- **I lost a massive amount of objects because I (probably) removed it from the device, so the @#$%^& system assumed the objects were to be removed completely. DUCK!!!!!**
 		- I lost hundreds of waypoints, routes and recorded tracks for a trip I had done in Paris . THIS TOTALLY SUCKS!!!!
@@ -126,6 +127,7 @@ So what do you do if you're out of reach of the Internet?
 ## Suggested/desired improvements
 
 - allow to upload **basic** GPX files !!!!!!
+- the Library panel takes a lot of space and should be collapsible
 - replace the "lost sat" message with an audible warning and an indicator in the status area
 -  *one* track can be shown "permanently" on the map ("show on map"), but there is no way to remove the track if you don't remember what its name was; you have to go through all tracks and find the one that says "hide on map". in other words, there should be a list of tracks that are shown on the map.
 - hide pages that can't work, such as various sensors. These should appear once sensors are connected to the device.
